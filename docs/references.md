@@ -27,6 +27,8 @@
 | BIBFRAME | 标准 | 补充 | 未读 | 基于 Linked Data 的书目描述模型，探索传统图书馆编目体系向语义网络的转变。 | [BIBFRAME](https://www.loc.gov/bibframe/) |
 | CIDOC CRM | 标准 | 补充 | 未读 | 文化遗产领域的概念参考模型，研究跨领域实体、事件和关系的语义整合。 | [CIDOC CRM](https://cidoc-crm.org/) |
 | PROV-O | 标准 | 补充 | 未读 | W3C 来源溯源本体，描述实体、活动、参与者及其生成、使用关系。 | [PROV-O](https://www.w3.org/TR/prov-o/) |
+| ATMS | 论文 / 方法 | 补充 | 未读 | 基于假设的真值维护系统，通过显式管理假设集合及其依赖关系，支持在存在矛盾的信息下同时维持多个语境并避免大规模回溯。 | [An assumption-based TMS (1986)](https://doi.org/10.1016/0004-3702%2886%2990080-9) |
+| AGM | 理论 | 补充 | 未读 | 信念修正逻辑的经典形式化框架，围绕扩展、收缩与修正三类操作及最小变更原则，研究面对新信息或矛盾时信念集合的调整规律。 | [SEP: Logic of Belief Revision](https://plato.stanford.edu/entries/logic-belief-revision/) |
 
 ## 检索与知识访问
 
@@ -63,3 +65,5 @@
 | 名称 | 类型 | 优先级 | 状态 | 简介 | 来源 |
 | --- | --- | --- | --- | --- | --- |
 | Git | 项目 | 补充 | 未读 | 分布式版本控制系统，通过快照、分叉、指针、提交历史与差量记录文本演化轨迹。 | [Git](https://git-scm.com/) |
+| Event Sourcing | 模式 | 补充 | 未读 | 将状态的每次变更记录为不可变的只追加事件序列，通过重放事件历史重建当前或任意历史时刻的状态，并支持派生不同的读取视图。 | [Event Sourcing](https://martinfowler.com/eaaDev/EventSourcing.html) |
+| 双时态数据模型 | 模型 | 补充 | 未读 | 在数据记录中同时区分事实在现实中成立的时间与事实被系统录入或修正的时间，支持追溯历史状态与事后更正。 | [Bitemporal History](https://martinfowler.com/articles/bitemporal-history.html) |
