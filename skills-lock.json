@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "obelisk": {
+      "commit": "4c4f4476becdc43987fac34ad244fea59a0f0fb6",
+      "computedHash": "4ad400383bebe0b60ff98d36789e0813c53a9789872242de28c64acc6dd59dcc",
+      "skillPath": "skills/obelisk/SKILL.md",
+      "source": "tommy0103/obelisk-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
