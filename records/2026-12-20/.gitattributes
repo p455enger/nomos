@@ -1,0 +1,4 @@
+# 保留原始草单的行尾空格和换行，以及导出材料的原始字节。
+questions-initial.md -text whitespace=cr-at-eol,-blank-at-eol
+materials/*.json -text
+materials/persistence-question.md -text whitespace=cr-at-eol
