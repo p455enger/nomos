@@ -66,7 +66,7 @@
 
 | 名称 | 类型 | 优先级 | 状态 | 简介 | 来源 |
 | --- | --- | --- | --- | --- | --- |
-| Git | 项目 | 补充 | 未读 | 分布式版本控制系统，通过快照、分叉、指针、提交历史与差量记录文本演化轨迹。 | [Git](https://git-scm.com/) |
+| Git | 项目 | 补充 | 已摘录 | 分布式版本控制系统，以对象保存内容、目录树和提交关系，引用可以移动。 | [Git](https://git-scm.com/) / [术语表](https://git-scm.com/docs/gitglossary) / [版本与路径](https://git-scm.com/docs/gitrevisions) / [差异与重命名检测](https://git-scm.com/docs/git-diff) |
 | Event Sourcing | 模式 | 补充 | 未读 | 将状态的每次变更记录为不可变的只追加事件序列，通过重放事件历史重建当前或任意历史时刻的状态，并支持派生不同的读取视图。 | [Event Sourcing](https://martinfowler.com/eaaDev/EventSourcing.html) |
 | 双时态数据模型 | 模型 | 补充 | 未读 | 在数据记录中同时区分事实在现实中成立的时间与事实被系统录入或修正的时间，支持追溯历史状态与事后更正。 | [Bitemporal History](https://martinfowler.com/articles/bitemporal-history.html) |
 
@@ -114,3 +114,15 @@
 | Hutter Prize | 竞赛 | 补充 | 已摘录 | 以发现数据规律的能力与智能密切相关为动机，在规定的资源条件下比较对维基百科样本的无损压缩成绩。 | [竞赛动机与规则](https://prize.hutter1.net/) |
 | Language Modeling Is Compression | 论文 | 补充 | 已摘录 | Grégoire Delétang 等，2023 年。摘要说明预测模型与无损压缩器之间的转换，考察语言模型的压缩能力。 | [论文摘要](https://arxiv.org/abs/2309.10668) |
 | Retrieval as Reasoning | 论文 | 补充 | 已摘录 | Haoliang Ming 等，2026 年。Self-Evolving Agent-Native Retrieval via LLM-Wiki。摘要介绍智能体如何在相互链接的页面之间搜索、阅读、追查并判断证据是否充分。 | [论文摘要](https://arxiv.org/abs/2605.25480) |
+
+## 智能体工程
+
+| 名称 | 类型 | 优先级 | 状态 | 简介 | 来源 |
+| --- | --- | --- | --- | --- | --- |
+| DeepSeek Harness | 项目 | 核心 | 已调研 | 智能体运行框架，分层维护子系统说明、包契约和历史格式记录，提供文档链接、源码声明与示例检查。 | [项目仓库](https://github.com/deepseek-ai/deepseek-harness/) / [笔记](../research/deepseek-harness.md) |
+
+## 文本编排与编码
+
+| 名称 | 类型 | 优先级 | 状态 | 简介 | 来源 |
+| --- | --- | --- | --- | --- | --- |
+| TEI P5 | 规范 | 补充 | 已摘录 | 文本编码指南，区分篇章的层级划分、标题、段落和目录指涉。 | [文本结构与章节目次](https://tei-c.org/release/doc/tei-p5-doc/en/html/DS.html) |

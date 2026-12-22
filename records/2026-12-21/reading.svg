@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="524" viewBox="0 0 1160 524" role="img" aria-labelledby="title desc">
+  <title id="title">同一句引用，补读次序不同，两位读者怎样选择主引？</title>
+  <desc id="desc">先读同段的甲从两段缩到一段。先读邻段的乙一度多引机器复核，补回同段两句后收回。两位读者最后都选择规定试探条件的一段。线条表示读者先后作出的判断，不表示因果。</desc>
+  <style>
+    text{font-family:"Microsoft YaHei","Noto Sans SC","PingFang SC",sans-serif;fill:#172e3a}
+    .meta{font-size:16px;font-weight:600;letter-spacing:1px;fill:#506470}
+    .h{font-size:29px;font-weight:700}
+    .row{font-size:20px;font-weight:600}
+    .decision{font-size:19px;font-weight:600}
+    .tag{font-size:16px;font-weight:600}
+    .note{font-size:16px;fill:#475e69}
+    .local{fill:#006e63}
+    .next{fill:#96421b}
+    .connector{fill:none;stroke:#778891;stroke-width:2;marker-end:url(#tip)}
+  </style>
+  <defs>
+    <marker id="tip" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto">
+      <path d="M1 1L7 4L1 7" fill="none" stroke="#778891" stroke-width="1.3"/>
+    </marker>
+  </defs>
+  <rect width="1160" height="524" rx="14" fill="#faf9f5"/>
+  <text x="38" y="40" class="meta">有限确定性　/　两次阅读的实际选择</text>
+  <text x="38" y="88" class="h">“有限确定性在这里提出一个建设问题。”　“这里”指什么？</text>
+  <path d="M38 116H1122M38 303H1122M38 445H1122" stroke="#ccd5d4"/>
+  <g text-anchor="middle" class="meta">
+    <text x="320" y="150">只补引用所在句</text>
+    <text x="623" y="150">再读一处</text>
+    <text x="960" y="150">补齐另一处</text>
+  </g>
+  <g class="row">
+    <text x="38" y="215">读者甲</text>
+    <text x="38" y="353">读者乙</text>
+  </g>
+  <g class="tag">
+    <text x="38" y="245" class="local">先读同段</text>
+    <text x="38" y="383" class="next">先读邻段</text>
+  </g>
+  <g class="connector">
+    <path d="M453 230H478"/><path d="M765 230H793"/>
+    <path d="M453 370H478"/><path d="M765 370H793"/>
+  </g>
+  <g fill="#edf1f3" stroke="#d2dce1">
+    <rect x="186" y="178" width="259" height="104" rx="9"/>
+    <rect x="186" y="318" width="259" height="104" rx="9"/>
+  </g>
+  <g fill="#ddf1ea" stroke="#abd8ca">
+    <rect x="488" y="178" width="270" height="104" rx="9"/>
+    <rect x="801" y="318" width="320" height="104" rx="9"/>
+  </g>
+  <g fill="#f9eadc" stroke="#ebceb3">
+    <rect x="488" y="318" width="270" height="104" rx="9"/>
+    <rect x="801" y="178" width="320" height="104" rx="9"/>
+  </g>
+  <g text-anchor="middle">
+    <g class="tag">
+      <text x="315" y="215" fill="#516875">还不知道要建设什么</text>
+      <text x="315" y="355" fill="#516875">还不知道要建设什么</text>
+      <text x="623" y="215" class="local">同段 · 分别试算</text>
+      <text x="961" y="355" class="local">同段 · 分别试算</text>
+      <text x="623" y="355" class="next">邻段 · 机器复核</text>
+      <text x="961" y="215" class="next">邻段 · 机器复核</text>
+    </g>
+    <g class="decision">
+      <text x="315" y="252">探索条件 ＋ 证明检查</text>
+      <text x="623" y="252">只引探索条件</text>
+      <text x="961" y="252">仍只引探索条件</text>
+      <text x="315" y="392">只引探索条件</text>
+      <text x="623" y="392">探索条件 ＋ 机器复核</text>
+      <text x="961" y="392">改回只引探索条件</text>
+    </g>
+  </g>
+  <text x="38" y="478" class="note">同段前后句交代了试算的目的。量器名称还读不准，能否按不同读法分别推算，看结论何时分岔？</text>
+  <text x="38" y="505" class="note">此后补入换例理由和后稿提问，两人均未再改选。图中概括了两次阅读，不能据此推断哪种顺序普遍更好。</text>
+</svg>

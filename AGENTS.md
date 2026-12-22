@@ -2,7 +2,7 @@
 
 `nomos` 是面向开放式研究与人机协作的知识基础设施仓库。
 
-[项目命题](docs/orientation.md)已正式确立。第一阶段的[理论前提](docs/premises.md)与[工程研究问题](docs/tensions.md)已经成文。[当前议程](questions.md)从轨迹与引用入手，系统边界与架构仍待考察。[最近的讨论](records/2026-12-20/README.md)接续[第一阶段收敛记录](records/2026-12-19/convergence.md)。阅读实验 001、002 暂置，不能从已有脚本或目录推断研究路线已经确定。
+[项目命题](docs/orientation.md)已正式确立。第一阶段的[理论前提](docs/premises.md)与[工程研究问题](docs/tensions.md)已经成文。[当前议程](questions.md)从轨迹与引用入手，系统边界与架构仍待考察。[引用修订](records/2026-12-21/README.md)接续[工作面与按需读取的讨论](records/2026-12-20-minimal-structure/README.md)。不能从已有脚本或目录推断研究路线已经确定。
 
 ## 仓库地图
 
@@ -16,8 +16,8 @@
 | [questions.md](questions.md) | 研究议程与工作次序 | 探索图景 | 区分研究者的直觉、已确认的问题与待检验的假设 |
 | [cases/](cases/AGENTS.md) | 具体研究活动及其材料 | 案例 | [案例 001](cases/001-top-down-bottom-up/case.md)考察同一讨论在重读中的用途变化 |
 | [research/](research/AGENTS.md) | 单对象调研笔记（`<slug>.md`）与跨对象专题对照报告 | `research-note` / `comparison-report` | [Nowledge Mem](research/nowledge-mem.md) · [从交接稿回到原话](research/revisiting-a-discussion.md) |
-| [experiments/](experiments/AGENTS.md) | 工程实验与复现材料 | 实验方案与记录 | [交接目的与原文的作用](experiments/README.md) · [发言归属核验](experiments/003-dialogue-reconstruction/README.md) |
-| [records/](records/2026-12-19/README.md) | 有日期的阶段记录与工作区快照 | 过程记录 | [对齐与收敛](records/2026-12-19/convergence.md) · [从轨迹与引用回到历时实践](records/2026-12-20/README.md)。区分参与者原话、当时的取舍与事后解释 |
+| [experiments/](experiments/AGENTS.md) | 工程实验与复现材料 | 实验方案与记录 | [发言归属核验](experiments/003-dialogue-reconstruction/README.md) · [改写后的引用定位](experiments/004-reference-revision/README.md) |
+| [records/](records/2026-12-19/README.md) | 有日期的阶段记录与工作区快照 | 过程记录 | [对齐与收敛](records/2026-12-19/convergence.md) · [从轨迹与引用回到历时实践](records/2026-12-20/README.md) · [最小充分结构](records/2026-12-20-minimal-structure/README.md)。区分参与者原话、当时的取舍与事后解释 |
 | `archived/` | 历史快照 | 归档（排除目录） | 只读，仅查证历史引用时读取，不修改其中的表述或链接 |
 
 ## 上下文与依赖边界
@@ -31,6 +31,7 @@
 
 - **技术栈**：仓库自有代码、实验脚本和测试统一使用 TypeScript。各目录的运行和检查命令见对应的 `AGENTS.md`。
 - **改动权限**：未明确要求写入文件时，审查、重构与润色任务只报告发现或给出草稿。
+- **何时重审理论前提**：已有理论能说明的困难，先在工作面上检验具体取舍。实践表明已有框架下的规定不够充分，或原有判断需要改变时，再回到[理论前提](docs/premises.md#二认识的规定性与过程性)，说明哪一步受到影响及其根据。
 - **探索阶段不套用写作规范**：自由讨论思路与形成概念时，不需要加载写作类技能。
 - **按需加载技能**（本仓自建技能保持核心通用，仓库路径与排除规则以本文件为准）：
 
