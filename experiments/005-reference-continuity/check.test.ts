@@ -68,6 +68,16 @@ test('同文移到另一个文件，保留比较的两端，不能推定旧链�
   assert.deepEqual(result.candidates, [{ path: 'new.md', line: 2 }]);
 });
 
+test('显式术语锚点仍可达时，改题与改义均需报告节文差异', () => {
+  const source = '### 轨迹 <a id="trajectory"></a>\n旧说明';
+  const next = '### 研究轨迹 <a id="trajectory"></a>\n新说明';
+  const r = comparePair(source, next, '#trajectory');
+  assert.equal(r.status, '标题可达');
+  assert.equal(r.scope, '节文或标题路径已变');
+  assert.equal(r.candidates.length, 0);
+  assert.equal(comparePair(source, next + '\n' + source, 'trajectory').status, '标题重复');
+});
+
 test('列出节内首处差异，未知旧文时不补写解释', () => {
   const result = comparePair('# 入口\n拟先做甲', '# 入口\n拟先做乙', '入口');
   assert.deepEqual(result.difference, { offset: 1, before: '拟先做甲', after: '拟先做乙' });

@@ -29,7 +29,7 @@ node experiments/005-reference-continuity/check.ts --since
 
 ## 比较自己指定的两稿
 
-把修改前的文件与拟议新稿作为两个实参。可以直接指定已有文件或临时副本。下例取保存下来的工作面和现在的工作面，核对旧节题。它不要求安装外部归档工具。
+把修改前的文件与拟议新稿作为两个实参。可以直接指定已有文件或临时副本。下例取重组前留存的工作面与重组后的专题页，核对旧节题。它不要求安装外部归档工具。
 
 ```powershell
 node experiments/005-reference-continuity/check.ts --from records/2026-12-21/work-surface.md --to research/minimal-sufficient-structure.md --fragment 只改一项条件哪些判断要跟着重查
@@ -39,6 +39,6 @@ node experiments/005-reference-continuity/check.ts --from records/2026-12-21/wor
 
 ## 程序不会替人确认的事
 
-本实验识别本仓样本里的普通 ATX 标题，略过围栏代码块中的标题。标题键按小写、清除部分标点、空格换连字符生成。未实现任意渲染器的编号、内联标记、显式 HTML 锚点及复杂嵌套。文本对比按 LF，忽略文件末尾单个换行。父标题与节文都相同，仍可能因外部依据或用途变化而需要重审。比较不到差异，也不能证明不存在未登记的引用。
+本实验识别本仓样本里的普通 ATX 标题，略过围栏代码块中的标题。[与局部读取共用的解析器](../../tools/sections.ts)优先使用标题末尾的显式锚点，其余标题按小写、清除部分标点、空格换连字符生成键。未实现任意渲染器的编号、内联标记和复杂嵌套。文本对比按 LF，忽略文件末尾单个换行。父标题与节文都相同，仍可能因外部依据或用途变化而需要重审。比较不到差异，也不能证明不存在未登记的引用。
 
 退出成功只表示对照已完成。引用差异、候选和未知项供人核对。基准损坏、旧端无唯一选择或参数错误使命令失败。用 `node --test experiments/005-reference-continuity/check.test.ts` 运行本组测试。

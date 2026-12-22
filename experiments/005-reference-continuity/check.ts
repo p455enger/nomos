@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
+import { lines, sections } from '../../tools/sections.ts';
 
 const repo = new URL('../../', import.meta.url);
 const records = new URL('records/2026-12-22/', repo);
@@ -17,34 +18,7 @@ export type Ref = {
   id: string; label: string; path: string; frag: string; line: number; quote: string; moved: string;
 };
 type Files = ReadonlyMap<string, string>;
-type Section = { title: string; key: string; start: number; end: number; parents: string[] };
 const normalize = (s: string) => s.replaceAll('\r\n', '\n');
-const lines = (s: string) => s === '' ? [] : normalize(s).replace(/\n$/, '').split('\n');
-
-// Only simple ATX headings in this corpus. Equal keys are ambiguous, never silently numbered.
-function sections(rows: string[]) {
-  const all: Section[] = [];
-  const stack: Array<Section & { level: number }> = [];
-  let fence = '';
-  for (const [i, row] of rows.entries()) {
-    if (fence) {
-      if (row.trim().length >= fence.length && [...row.trim()].every(c => c === fence[0])) fence = '';
-      continue;
-    }
-    const marker = /^ {0,3}(`{3,}|~{3,})/.exec(row);
-    if (marker) { fence = marker[1]!; continue; }
-    const match = /^(#{1,6}) +(.+?)\s*$/.exec(row);
-    if (!match) continue;
-    const level = match[1]!.length;
-    while (stack.length && stack.at(-1)!.level >= level) stack.pop()!.end = i;
-    const title = match[2]!;
-    const key = title.toLowerCase().replace(/[^\p{L}\p{M}\p{N}_ -]/gu, '').replaceAll(' ', '-');
-    const section = { level, title, key, start: i, end: rows.length, parents: stack.map(s => s.title) };
-    stack.push(section);
-    all.push(section);
-  }
-  return all;
-}
 
 function at(rows: string[], index: number) {
   const s = sections(rows).findLast(h => h.start <= index && index < h.end);
