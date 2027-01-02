@@ -1,0 +1,16 @@
+{
+  "name": "nomos",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.12" },
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc --noEmit",
+    "check:docs": "node scripts/check-docs.ts",
+    "check": "npm run typecheck && npm test && npm run check:docs"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.3",
+    "typescript": "6.0.3"
+  }
+}

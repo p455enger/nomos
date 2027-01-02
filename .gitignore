@@ -1,0 +1,3 @@
+node_modules/
+# Local Harness skill (Junction)
+/.agents/skills/obelisk/
